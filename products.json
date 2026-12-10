@@ -23,7 +23,7 @@
         "Đổi mật khẩu & bảo mật đầy đủ",
         "Giao acc ngay sau khi chuyển khoản"
       ],
-      "price": "119.000",
+      "price": "115.000",
       "unit": "đ",
       "priceNote": "",
       "button": "MUA GÓI 50M QUA DISCORD",
@@ -52,7 +52,7 @@
         "Đổi mật khẩu & bảo mật đầy đủ",
         "Giao acc ngay sau khi chuyển khoản"
       ],
-      "price": "250.000",
+      "price": "220.000",
       "unit": "đ",
       "priceNote": "",
       "button": "MUA GÓI 100M QUA DISCORD",
@@ -87,7 +87,8 @@
       "priceNote": "",
       "button": "MUA GÓI 30M QUA DISCORD",
       "image": "anh-50m.jpg",
-      "imagePosition": "center"
+      "imagePosition": "center",
+      "hidden": true
     },
     {
       "name": "SHIP XU",
@@ -98,7 +99,7 @@
       "specs": [
         {
           "label": "Đơn giá",
-          "value": "9K / 1M"
+          "value": "8K / 1M"
         },
         {
           "label": "Tình trạng",
@@ -106,7 +107,7 @@
         }
       ],
       "features": [],
-      "price": "8-9.000",
+      "price": "8.000",
       "unit": "đ",
       "priceNote": " / 1M",
       "button": "ĐẶT SHIP XU QUA DISCORD",
