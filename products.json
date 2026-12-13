@@ -269,6 +269,12 @@
       "tag": "Thần khí Hipfire",
       "desc": "Chiến Dịch (Thoát Hiểm) · Hipfire bắn ít giật · <250k",
       "code": "6M4TG7C07BHIJ1FP4BPLN"
+    },
+    {
+      "name": "KC17 Assault Rifle",
+      "tag": "Thần khí",
+      "desc": "Chiến Dịch (Thoát Hiểm)",
+      "code": "6M7K49C07BHNBPCAG6PBF"
     }
   ]
 }
