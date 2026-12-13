@@ -5,7 +5,7 @@
     {
       "name": "ACC CLONE 50M",
       "badge": "ACC CLONEXU",
-      "vip": false,
+      "vip": true,
       "status": "Còn hàng",
       "desc": "Lv 33-55, phù hợp kéo lão bản hoặc ship xu, hoặc trải nghiệm trang bị cao cấp mà không lo thiếu xu.",
       "specs": [
@@ -23,18 +23,18 @@
         "Đổi mật khẩu & bảo mật đầy đủ",
         "Giao acc ngay sau khi chuyển khoản"
       ],
-      "price": "89.000",
+      "price": "95.000",
       "unit": "đ",
       "priceNote": "",
       "button": "MUA GÓI 50M QUA DISCORD",
       "image": "anh-50m.jpg",
       "imagePosition": "center",
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "ACC CLONE 100M",
       "badge": "ACC CLONE XU",
-      "vip": true,
+      "vip": false,
       "vipLabel": "★ BÁN CHẠY",
       "status": "Còn hàng",
       "desc": "Lv 33-55, phù hợp kéo lão bản hoặc ship xu, hoặc trải nghiệm trang bị cao cấp mà không lo thiếu xu.",
@@ -84,13 +84,13 @@
         "Đổi mật khẩu & bảo mật đầy đủ",
         "Giao acc ngay sau khi chuyển khoản"
       ],
-      "price": "55.000",
+      "price": "45.000",
       "unit": "đ",
       "priceNote": "",
       "button": "MUA GÓI 25M QUA DISCORD",
       "image": "anh-50m.jpg",
       "imagePosition": "center",
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "SHIP XU",
