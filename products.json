@@ -34,7 +34,7 @@
     {
       "name": "ACC CLONE 100M",
       "badge": "ACC CLONE XU",
-      "vip": false,
+      "vip": true,
       "vipLabel": "★ BÁN CHẠY",
       "status": "Còn hàng",
       "desc": "Lv 33-55, phù hợp kéo lão bản hoặc ship xu, hoặc trải nghiệm trang bị cao cấp mà không lo thiếu xu.",
@@ -53,7 +53,7 @@
         "Đổi mật khẩu & bảo mật đầy đủ",
         "Giao acc ngay sau khi chuyển khoản"
       ],
-      "price": "140.000",
+      "price": "190.000",
       "unit": "đ",
       "priceNote": "",
       "button": "MUA GÓI 100M QUA DISCORD",
@@ -61,7 +61,7 @@
       "imagePosition": "center",
       "imageTransform": "scaleX(-1)",
       "imageOrigin": "center",
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "ACC CLONE 25M",
