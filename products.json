@@ -157,12 +157,6 @@
       "code": "6LQVAU007BHN5P3OFB85V"
     },
     {
-      "name": "MK47 Assault Rifle",
-      "tag": "Thần khí",
-      "desc": "Chiến Dịch (Thoát Hiểm)",
-      "code": "6M1NLR807BHGORFKITL9C"
-    },
-    {
       "name": "P90 Submachine Gun",
       "tag": "Thần khí",
       "desc": "Chiến Dịch (Thoát Hiểm)",
@@ -263,6 +257,12 @@
       "tag": "Thần khí",
       "desc": "Chiến Dịch (Thoát Hiểm)",
       "code": "6M8C55S0CVO4B3PRS9EDM"
+    },
+    {
+      "name": "MK47 Assault Rifle",
+      "tag": "Thần khí",
+      "desc": "Chiến Dịch (Thoát Hiểm)",
+      "code": "6M8JIIC07BHN85CU3RBJN"
     }
   ]
 }
